@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: helvetica, impact, tahoma, sans-serif;
+}
+
+.divider-line {
+  border: none;
+  height: 3px;
+  background-color: #060e2e;
+  margin: 80px 0 40px 0;
+}
+
+/* Todas las secciones que usas como ancla */
+#top,
+#about,
+#services,
+#proyects,
+#contact {
+  scroll-margin-top: 80px; /* deja espacio para el navbar fijo */
+}
+
+/*---------barra de navegacion-----------*/
+#nav-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar-brand img {
+  height: 40px;
+  padding-left: 30px;
+}
+
+.navbar-nav li {
+  padding: 0 10px;
+}
+
+.navbar-nav li a {
+  float: right;
+  text-align: left;
+  font-size: 1.2rem;
+}
+
+/*---Color importante-----*/
+
+#nav-bar .nav-link {
+  transition: opacity 0.5s ease;
+}
+#nav-bar .nav-link:hover {
+  opacity: 0.3;
+}
+
+.navbar {
+  background: #fff;
+}
+
+.navbar-toggler {
+  border: none !important;
+}
+
+.nav-link {
+  color: #555 !important;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/*---About---*/
+
+#about {
+  margin-top: 90px;
+  margin-bottom: 100px;
+}
+
+#about .container {
+  display: flex; /* activa flexbox */
+  align-items: center; /* alinea verticalmente */
+  justify-content: space-between; /* separa texto e imagen */
+  gap: 80px; /* espacio entre ambos */
+  max-width: 1400px; /* más ancho total del contenedor */
+  margin: 0 auto; /* centra horizontalmente */
+  padding: 0 40px; /* espacio lateral interno */
+}
+
+#about .container div {
+  max-width: 800px; /* controla ancho del bloque de texto */
+}
+
+#about .container p {
+  font-size: 1.2rem;
+  text-align: justify; /* opcional: texto alineado */
+}
+
+#about .container img {
+  width: 800px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* --- Responsive (móvil) --- */
+@media (max-width: 992px) {
+  #about .container {
+    flex-direction: column;
+    text-align: center;
+    max-width: 100%; /* usa todo el ancho en móvil */
+    gap: 40px;
+  }
+
+  #about .container div {
+    max-width: 100%;
+  }
+
+  #about .container img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/*---Nuestros servicios---*/
+#services {
+  background: #0b255e;
+  color: #fff;
+  padding: 60px 0; /* en vez de height fijo */
+  text-align: center;
+}
+
+#services h1 {
+  color: #efefef !important;
+  margin-bottom: 40px;
+}
+
+.rowservices {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap; /* si no caben bajan */
+}
+
+.rowservices .col-md-3 {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1 1 220px; /* se adaptan al espacio */
+  max-width: 250px;
+}
+
+#services p {
+  font-size: 14px;
+  margin-top: 15px;
+  color: #ccc;
+  text-align: justify;
+}
+
+/*---proyects---*/
+
+#proyects {
+  text-align: center;
+  padding: 40px 0;
+}
+
+/*------contactanos-------*/
+
+#contact {
+  background: #efefef;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  color: #060e2e;
+}
+
+.form-group {
+  padding: 15px;
+}
+
+/*-------footer-------*/
+
+#footer {
+  background: #333;
+  color: #fff;
+  padding-top: 12px;
+  padding-bottom: 16px;
+}
